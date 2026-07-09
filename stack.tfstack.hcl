@@ -26,7 +26,7 @@ required_providers {
 variable "tfe_license" {
   type      = string
   sensitive = true
-  ephemeral = true  # <-- the combination of sensitive + ephemeral triggers the bug
+  # ephemeral = true  # <-- the combination of sensitive + ephemeral triggers the bug
   description = "TFE/TFC license string. Supplied by a Variable Set (sensitive + ephemeral)."
 }
 
