@@ -1,0 +1,5 @@
+# testing.tfvars.example
+# Copy this to testing.tfvars and fill in real values before running locally.
+
+tfe_license = "REPLACE_ME"
+aws_region  = "us-east-1"

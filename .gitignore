@@ -1,0 +1,6 @@
+# .gitignore
+*.tfvars
+!testing.tfvars.example
+.terraform/
+.terraform.lock.hcl
+tfplan
